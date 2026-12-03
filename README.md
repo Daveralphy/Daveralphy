@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/40669170?v=4" width="140" alt="Raphael Daveal Eferire" />
 
 # Raphael Daveal Eferire
 
